@@ -1,0 +1,182 @@
+Dari semua penjelasan di atas jelaskan secara lebih lengkap dan detail kembali mengenai diagram koneksi Rangkaian komponen penyusun pada Automated IC Programming DP1000-G5 sebagai berikut : SICK RELY, SW9101112, LRS-350-24, LRS-150-15, MBDLN25SG, 100W 50 Ωj, SSR-40 AA, H3YN,
+Schneider Electric Vlgl IDPN ELE LON C20, YUNPEN EMI FILTER, SSR-10 DA hingga komponen tambahannya.
+
+Komponen :
+
+Daya Utama
+220V AC, YUNPEN EMI FILTER, Schneider Electric Vlgl IDPN ELE LON C20 (Miniature Circuit Breaker, MCB), SW9101112 (Switching Power Supply).
+
+Cara Kerja : 220V AC -> YUNPEN EMI FILTER -> Schneider Electric MCB -> SW9101112(switching AC->DC) -> 24V DC ke LRS-350-24 atau / dan 15V DC ke LRS-150-15.
+
+Tegangan Sekunder
+LRS-350-24 (Power Supply 24V DC, 350W), LRS-150-15 (Power Supply 15V DC, 150W).
+
+Cara Kerja : SW9101112(switching AC->DC) -> LRS-350-24 -> MBDLN25SG (Servo Driver) atau / dan SSR-40 AA.
+
+SW9101112(switching AC->DC) -> LRS-350-24(for timer&relay) -> H3YN (Timer Relay) atau / dan SSR-10 DA.
+
+Sistem Aktuasi Mekanik 
+MBDLN25SG (Servo Driver)
+100W 50 Ωj (Wirewound Resistor)
+Motor Servo
+
+Cara Kerja : LRS-350-24 atau / dan Sinyal kontrol dari PLC -> MBDLN25SG -> motor servo atau / dan 100W 50 Ωj.
+
+Sistem Kontrol dan Relay 
+H3YN (Timer Relay)
+SSR-40 AA (Solid State Relay AC)
+SSR-10 DA (Solid State Relay DC)
+
+Cara Kerja : LRS-150-15 atau / dan Sinyal kontrol dari PLC -> SSR-10 DA.
+
+Sinyal kontrol dari PLC -> SSR-40 AA -> Mengalirkan arus AC ke perangkat.
+
+H3YN -> SSR-10 DA -> Mengalirkan arus DC ke perangkat kecil.
+
+SICK RELY (Sensor Safety Relay)
+Cara Kerja -> tombol darurat atau pengaman mekanik -> SICK RELY -> sinyal ke PLC(shutdown, pause, dll.).
+
+Lengkap : AC 220V -> EMI Filter -> MCB -> SW9101112.
+
+SW9101112 -> LRS-350-24, SW9101112 -> LRS-150-15.
+
+PLC -> Mengontrol sinyal ke MBDLN25SG, H3YN, SSR-40 AA, dan SSR-10 DA. H3YN -> Mengaktifkan SSR-10 DA, SSR-40 AA -> Mengontrol perangkat AC.
+
+LRS-350-24 -> MBDLN25SG -> 100W 50 Ωj -> Motor Servo.
+
+SICK RELY -> Memberikan sinyal shutdown darurat ke PLC.
+
+
+1. Distribusi Daya Utama
+Komponen:
+Sumber Daya AC (220V AC)
+YUNPEN EMI FILTER
+Schneider Electric Vlgl IDPN ELE LON C20 (Miniature Circuit Breaker, MCB)
+SW9101112 (Switching Power Supply)
+
+Diagram Koneksi:
+    1. Sumber Daya AC (220V AC):
+    - Merupakan input utama ke sistem.
+    - Mengalirkan daya ke komponen pertama, yaitu YUNPEN EMI FILTER.
+
+    2. YUNPEN EMI FILTER:
+    Fungsi: Menghilangkan interferensi elektromagnetik dan memastikan daya bersih masuk ke sistem.
+    Koneksi:
+        Input: Terhubung langsung ke sumber daya AC.
+        Output: Diteruskan ke Schneider Electric MCB.
+
+    3. Schneider Electric Vlgl IDPN ELE LON C20 (MCB):
+    Fungsi: Melindungi rangkaian dari lonjakan daya atau arus berlebih.
+    Koneksi:
+        Input: Output dari YUNPEN EMI FILTER.
+        Output: Mengalirkan daya ke SW9101112.
+
+    4. SW9101112 (Switching Power Supply):
+    Fungsi: Mengonversi tegangan AC menjadi DC dengan tegangan stabil.
+    Koneksi:
+        Input: Output dari MCB (220V AC).
+        Output:
+        - Memberikan daya 24V DC ke LRS-350-24.
+        - Memberikan daya 15V DC ke LRS-150-15.
+
+2. Distribusi Tegangan Sekunder
+Komponen:
+LRS-350-24 (Power Supply 24V DC, 350W)
+LRS-150-15 (Power Supply 15V DC, 150W)
+
+Diagram Koneksi:
+    1. LRS-350-24:
+    Fungsi: Memberikan tegangan 24V DC untuk perangkat yang membutuhkan daya tinggi.
+    Koneksi:
+        Input: Output dari SW9101112.
+        Output:
+        - Memberikan daya ke MBDLN25SG (Servo Driver).
+        - Memberikan daya ke SSR-40 AA.
+
+    2. LRS-150-15:
+    Fungsi: Memberikan tegangan 15V DC untuk perangkat berdaya rendah seperti timer dan relay.
+    Koneksi:
+        Input: Output dari SW9101112.
+        Output:
+        - Memberikan daya ke H3YN (Timer Relay).
+        - Memberikan daya ke SSR-10 DA.
+
+3. Sistem Aktuasi Mekanik
+Komponen:
+MBDLN25SG (Servo Driver)
+100W 50 Ωj (Wirewound Resistor)
+Motor Servo
+
+Diagram Koneksi:
+    1. MBDLN25SG (Servo Driver):
+    Fungsi: Mengontrol motor servo untuk pergerakan presisi.
+    Koneksi:
+        Input:
+        - Tegangan 24V DC dari LRS-350-24.
+        - Sinyal kontrol dari PLC.
+        Output:
+        - Sinyal ke motor servo.
+        - Terhubung ke 100W 50 Ωj untuk menyerap kelebihan daya.
+
+    2. 100W 50 Ωj (Wirewound Resistor):
+    Fungsi: Mengelola lonjakan daya dan melindungi motor servo.
+    Koneksi:
+        - Dipasang antara MBDLN25SG dan motor servo.
+
+    3. Motor Servo:
+    Fungsi: Menggerakkan komponen mekanis mesin.
+    Koneksi:
+        Input: Tegangan dan sinyal dari MBDLN25SG melalui 100W 50 Ωj.
+
+4. Sistem Kontrol dan Relay
+Komponen:
+H3YN (Timer Relay)
+SSR-40 AA (Solid State Relay AC)
+SSR-10 DA (Solid State Relay DC)
+
+Diagram Koneksi:
+    1. H3YN (Timer Relay):
+    Fungsi: Memberikan penundaan waktu untuk mengontrol perangkat.
+    Koneksi:
+        Input:
+        - Tegangan 15V DC dari LRS-150-15.
+        - Sinyal kontrol dari PLC.
+        Output: Memberikan sinyal ke SSR-10 DA.
+
+    2. SSR-40 AA (Solid State Relay AC):
+    Fungsi: Mengontrol perangkat bertenaga AC seperti heater atau motor AC.
+    Koneksi:
+        Input: Sinyal kontrol dari PLC.
+        Output: Mengalirkan arus AC ke perangkat.
+
+    3. SSR-10 DA (Solid State Relay DC):
+    Fungsi: Mengontrol perangkat bertenaga DC seperti sensor.
+    Koneksi:
+        Input: Sinyal kontrol dari H3YN.
+        Output: Mengalirkan arus DC ke perangkat kecil.
+
+5. SICK RELY (Sensor Safety Relay)
+Fungsi: Digunakan untuk mengelola sinyal dari sensor keselamatan (safety sensors).
+Koneksi:
+  Input: Sinyal dari sensor keselamatan (seperti tombol darurat atau pengaman mekanik).
+  Output: Memberikan sinyal ke PLC untuk mengontrol aksi darurat (shutdown, pause, dll.).
+
+ Diagrm Koneksi Lengkap
+    1. Distribusi Daya Utama:
+    - AC 220V → EMI Filter → MCB → SW9101112.
+
+    2. Distribusi Daya Sekunder:
+    SW9101112 → LRS-350-24 (24V DC untuk Servo Driver dan SSR-40 AA).
+    SW9101112 → LRS-150-15 (15V DC untuk H3YN dan SSR-10 DA).
+
+    3. Kontrol dan Relay:
+    PLC:
+        - Mengontrol sinyal ke MBDLN25SG, H3YN, SSR-40 AA, dan SSR-10 DA.
+    H3YN → Mengaktifkan SSR-10 DA.
+    SSR-40 AA → Mengontrol perangkat AC.
+
+    4. Aktuasi Mekanik:
+    LRS-350-24 → MBDLN25SG → 100W 50 Ωj → Motor Servo.
+
+    5. Proteksi dan Keselamatan:
+    SICK RELY → Memberikan sinyal shutdown darurat ke PLC.

@@ -1,0 +1,196 @@
+Training Advance Test Technician
+Macam Machine :
+ICT, Touch Up, pak istamin(eksekutif), pak Mulyono(engineer), pak masli(manager)
+Vmi, Glue, Tapping station, pak wahyu
+DP1000 software ada 2 com(auto tray dan dp100)
+
+IC Programming Machine
+DP600-A(Automated Tapping Machine User Manual)
+
+Auto Tray-250(User Manual)
+Software yang digunakan :
+DP1000G50032 Ver:1.3.18.143(Automated Programming System User Manual)
+DediWare NuProgPlus Version:3.19.9.2(Engineering Mode Icon:Select, Load Prj, Load, Buffer, Config, Save Prj, IC Info, DownPrj, ReadID, ReadIC, Blank, Erase, Program, Verify, Auto Batch.), (Production Mode Icon:SelectPrj, RunPrj, StopPrj).
+
+Test engineer upload firmware, report log to MES server(python, java, labview, CAN & LIN Languages, Labjack)
+pak Janri : leader, mbak Aris : Manager operator.
+pak joni gusril : engineering, pak waryantana : production, pak mulyadi : quality assurance.
+pak Dwi : Prod Leader, pak Beni Test Technician, pak Diyas : IPQC Inspector, Rilla : QA Leader.
+Pak kirno Sutopo : bagian IT
+Operator IC : Mona, Sumarni
+Ari Hadiana, Farizal, Derizal, Dazrizal, Azrizal, Marbisuk, Gus, Ahmad, pak Fitri, creed
+Software:IO BOard Flash Loader
+
+Check Station(ruangan/bagian) :
+Atas(belakang-depan) :
+-Storage Area
+-Potting room
+-Daily meeting
+-Empty tray
+-Tooling room
+-Zonar backend
+-Asi backend
+-IMI Dash backend
+-Carling backend
+-Borgwarner backend
+
+Kanan(belakang-depan) :
+-FCT
+-ICT
+-Finish good after posting
+-Kitting Comp Area
+-Prodection finish good
+-router room
+-coating line
+-IPQC Coating Inspection
+-Selective Solder
+-Glue&Tapping area
+-HVPO
+-John Deere
+-Stellantis
+-Post reflow inspection station iii
+-AOI station
+-FCT Station
+-HW Cal Station 1-24
+-Staff Office
+-Material Preparation
+-2KW
+-Component Preparation MI(Before&after cutting)
+-Quarantine Area
+-Labeling station
+
+Middle(belakang-depan) :
+-Quality Area
+-Coating room
+-SMT(2)
+-Manual insert(2)
+-Wave Solder Machine(2)
+-Selective Wave Machine
+-QA Office
+-Material Preparation
+
+Kiri(belakang-depan) :
+-Incomplete Rack
+-RM WareHouse
+-Inverter(4)
+-Usb Charger(9)
+-Glowring(2)
+-Debug
+-Meeting
+-FG area
+-WIP
+-VW backend line
+-SMT(3)
+-Staff Maintenance
+-Laser room
+-Router room
+
+2KW B/E, Preparation Area, Material Preparation, Component Preparation MI(Before & After Cutting), Component IMI, Component Casco, Component Littelfuse
+X-ray counter, Dry Cabinet, Selective Solder Machine,
+1090016153132
+SA100157R2 - Iwan
+
+-programming prosedure, test, target to complete
+-Work instruction, test, target to complete
+-Commisioning, test, target to complete
+-Loading list automatic, test, target to complete
+-Buy off esd, done
+-Validation protocol and checklist, process, target to complete
+-Interconnection firmware in server vs machine, target to complete
+-Define who authorize to upload into the server
+-DRN for this Evaluation, process, target to complete (Need to do simulation, how to load, how to do programming, how to inspection and verification, what marking to be used)
+
+Server : 10.206.110.50/antara benar atau salah
+-10.218.163.197
+
+1. Storage Area
+Area penyimpanan untuk bahan baku, komponen elektronik, atau barang jadi sebelum atau sesudah proses produksi. Area ini biasanya dikelola dengan sistem inventaris yang terintegrasi untuk memastikan ketersediaan dan pengelolaan stok secara efisien.
+2. Potting Room
+Ruangan khusus untuk proses potting, yaitu teknik melapisi komponen elektronik dengan resin untuk melindunginya dari kelembaban, getaran, atau gangguan eksternal lainnya.
+3. Daily Meeting
+Sesi rapat harian antara tim produksi, supervisor, dan manajemen untuk membahas target, kemajuan produksi, kendala, dan solusi yang harus diambil.
+4. Empty Tray
+Bagian untuk mengelola baki kosong yang digunakan untuk membawa komponen atau produk dalam proses produksi. Tray kosong dikembalikan ke area ini untuk digunakan kembali.
+5. Tooling Room
+Ruangan penyimpanan dan pemeliharaan alat-alat yang digunakan dalam produksi, seperti jig, fixture, atau perkakas khusus.
+6. Zonar Backend, Asi Backend, IMI Dash Backend, Carling Backend, Borgwarner Backend
+Setiap backend biasanya merujuk pada lini produksi atau bagian yang didedikasikan untuk pelanggan tertentu, seperti Zonar, Asi, IMI Dash, Carling, dan Borgwarner. Backend ini bertanggung jawab atas penyelesaian produk sesuai spesifikasi pelanggan.
+7. FCT (Functional Circuit Test)
+Stasiun pengujian yang memastikan bahwa semua fungsi pada sirkuit elektronik berjalan sesuai desain. Biasanya menggunakan perangkat uji otomatis.
+8. ICT (In-Circuit Test)
+Proses pengujian untuk memeriksa kualitas sambungan solder, koneksi komponen, dan parameter dasar listrik pada PCB sebelum dirakit lebih lanjut.
+9. Finish Good After Posting
+Area penyimpanan barang jadi setelah melalui proses akhir dan telah terposting dalam sistem inventaris perusahaan.
+10. Kitting Comp Area
+Bagian persiapan material (kitting) di mana komponen dikumpulkan sesuai dengan Bill of Materials (BOM) untuk satu proyek tertentu sebelum dikirim ke lini produksi.
+
+11. Production Finish Good
+Area penyimpanan sementara untuk barang jadi yang sudah melewati proses produksi namun belum siap dikirim ke pelanggan.
+12. Router Room
+Ruangan tempat penggunaan router untuk memotong atau membentuk PCB sesuai desain.
+13. Coating Line
+Bagian produksi tempat pelapisan PCB menggunakan bahan pelindung (coating) untuk melindungi komponen dari kelembaban atau korosi.
+14. IPQC Coating Inspection
+Pemeriksaan kualitas selama proses pelapisan (In-Process Quality Control) untuk memastikan coating merata dan sesuai standar.
+15. Selective Solder
+Mesin solder otomatis yang digunakan untuk menyolder bagian tertentu pada PCB, biasanya untuk komponen yang tidak bisa disolder dengan metode wave solder.
+16. Glue & Tapping Area
+Area untuk aplikasi lem atau pita perekat pada komponen atau PCB sebagai bagian dari proses perakitan.
+17. HVPO
+Bagian produksi atau pengujian produk high-voltage (tegangan tinggi) untuk memastikan keamanan dan fungsionalitasnya.
+18. John Deere, Stellantis
+Lini produksi yang didedikasikan untuk memenuhi pesanan pelanggan tertentu, seperti John Deere (industri alat berat) dan Stellantis (otomotif).
+19. Post Reflow Inspection Station III
+Stasiun inspeksi setelah proses reflow soldering untuk memeriksa kualitas solder dan memastikan tidak ada cacat pada sambungan solder.
+20. AOI Station (Automated Optical Inspection)
+Stasiun inspeksi otomatis menggunakan kamera untuk mendeteksi cacat seperti solder yang kurang sempurna atau komponen yang salah tempat.
+21. FCT Station
+Stasiun untuk pengujian fungsional produk elektronik setelah selesai dirakit.
+22. HW Cal Station 1-24
+Stasiun kalibrasi perangkat keras (Hardware Calibration) dengan nomor urut 1-24, yang memastikan semua perangkat berfungsi sesuai spesifikasi.
+23. Staff Office
+Area kantor untuk staf, supervisor, atau manajemen yang mendukung operasional produksi.
+24. Material Preparation
+Area untuk mempersiapkan bahan dan komponen yang akan digunakan dalam proses produksi.
+25. 2KW
+Lini atau proyek khusus yang mungkin merujuk pada produk dengan daya 2 kilowatt.
+26. Component Preparation MI (Before & After Cutting)
+Bagian persiapan komponen untuk proses manual insert (MI), termasuk pemotongan dan persiapan komponen sebelum dirakit.
+27. Quarantine Area
+Area khusus untuk menyimpan barang atau bahan yang belum lulus inspeksi atau membutuhkan evaluasi lebih lanjut.
+28. Labeling Station
+Stasiun untuk memberi label pada produk atau kemasan sebagai bagian dari identifikasi dan pelacakan.
+
+29. Quality Area
+Area khusus untuk tim Quality Assurance/Quality Control (QA/QC) untuk melakukan inspeksi dan pengujian produk.
+30. Coating Room
+Ruangan khusus untuk proses pelapisan PCB dengan bahan pelindung.
+31. SMT (Surface Mount Technology)
+Bagian produksi yang menggunakan mesin otomatis untuk menempatkan komponen pada PCB.
+32. Manual Insert (MI)
+Proses pemasangan komponen secara manual pada PCB, biasanya untuk komponen yang tidak bisa dipasang menggunakan mesin SMT.
+33. Wave Solder Machine
+Mesin solder otomatis yang menyolder seluruh sisi bawah PCB dengan metode gelombang timah cair.
+34. Selective Wave Machine
+Mesin solder yang lebih presisi, hanya menyolder area tertentu sesuai kebutuhan desain.
+35. QA Office
+Kantor tim QA untuk mengelola proses pengendalian mutu.
+
+36. Incomplete Rack
+Rak untuk menyimpan produk yang belum selesai dikerjakan.
+37. RM Warehouse (Raw Material Warehouse)
+Gudang untuk menyimpan bahan baku atau komponen elektronik sebelum proses produksi.
+38. Inverter, USB Charger, Glowring
+Produk-produk tertentu yang diproduksi oleh PT OSI Electronics.
+39. Debug
+Bagian untuk melakukan analisis dan perbaikan produk yang gagal uji atau mengalami cacat fungsi.
+40. FG Area (Finished Goods Area)
+Area penyimpanan barang jadi yang siap dikirim ke pelanggan.
+41. WIP (Work in Progress)
+Area penyimpanan barang yang sedang dalam proses produksi.
+42. VW Backend Line
+Lini produksi khusus untuk memenuhi kebutuhan pelanggan Volkswagen (VW).
+43. Staff Maintenance
+Bagian yang bertanggung jawab untuk pemeliharaan mesin dan fasilitas produksi.
+44. Laser Room
+Ruangan untuk proses pemotongan atau pengukiran menggunakan teknologi laser. 
